@@ -14,4 +14,10 @@ Aussi ce sera plus facile de trier ici toute les idée petit code ect...
 
 Si dans un des x univers existant il existe quelqu'un qui regarde ce code et qui pour une raison ou une autre souhaite copier mon code ou une partie je detail ci-dessous mes abitudes, mon agencement et comment globalement il fonctionne
 
-!!! A REMPLIR !!!
+//////
+
+Je savais plus trop quoi faire de ce projet mais j'ai trouvé une IDéE genialisime, ce projet sera... un pret-set de tout mes prochaint projet !!!
+
+Ducoup bahh ici yaura surement du css du js de html du php et des requettes mysql.
+
+ce genre de projet existe surement déjà mais j'ai jamais u la prétention de dire que j'étais créatif, et je m'en fou votre avis donc TG.
